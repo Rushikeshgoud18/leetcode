@@ -1,12 +1,17 @@
-class Solution:
-    def kidsWithCandies(self, candies: list[int], extraCandies: int) -> list[bool]:
-        maxcandies= max(candies)
-        ans=[]
+class Solution(object):
+    def kidsWithCandies(self, candies, extraCandies):
+        """
+        :type candies: List[int]
+        :type extraCandies: int
+        :rtype: List[bool]
+        """
+        max_candies = max(candies)
+        result = []
+
         for i in candies:
-            if (i+extraCandies)>= maxcandies:
-                ans.append(True)
+            if i + extraCandies >= max_candies:
+                result.append(True)
             else:
-                ans.append(False)
+                result.append(False)
 
-
-        return ans
+        return result
