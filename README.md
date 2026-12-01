@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Rushikeshgoud18/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Rushikeshgoud18/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/Rushikeshgoud18/leetcode/tree/master/1732-find-the-highest-altitude) |
+| [1773-count-items-matching-a-rule](https://github.com/Rushikeshgoud18/leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Rushikeshgoud18/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Rushikeshgoud18/leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 ## Two Pointers
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/Rushikeshgoud18/leetcode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Rushikeshgoud18/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/Rushikeshgoud18/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1773-count-items-matching-a-rule](https://github.com/Rushikeshgoud18/leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Rushikeshgoud18/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Greedy
 |  |
