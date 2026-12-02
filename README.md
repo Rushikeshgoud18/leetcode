@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/Rushikeshgoud18/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Rushikeshgoud18/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/Rushikeshgoud18/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Rushikeshgoud18/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rushikeshgoud18/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/Rushikeshgoud18/leetcode/tree/master/0541-reverse-string-ii) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Rushikeshgoud18/leetcode/tree/master/0242-valid-anagram) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Rushikeshgoud18/leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 ## Prefix Sum
 |  |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Rushikeshgoud18/leetcode/tree/master/0242-valid-anagram) |
 | [1512-number-of-good-pairs](https://github.com/Rushikeshgoud18/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
