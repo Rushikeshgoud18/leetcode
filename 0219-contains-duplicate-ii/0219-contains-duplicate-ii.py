@@ -5,10 +5,13 @@ class Solution(object):
         :type k: int
         :rtype: bool
         """
-        dup ={}
+        dup = {}
+
         for i,num in enumerate(nums):
-            if num in dup:
-                if i-dup[num]<=k:
-                    return True
-            dup[num]=i
+            if num in dup and i-dup[num] <= k:
+                return True
+
+            dup[num] = i
         return False
+                    
+       
